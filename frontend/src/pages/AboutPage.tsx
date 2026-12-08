@@ -172,6 +172,26 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
+      {/* Editorial Standards & Original Curation */}
+      <section className="space-y-4">
+        <h2 className="text-xl font-bold text-white flex items-center gap-2">
+          <Sparkles className="w-5 h-5 text-[#818cf8]" />
+          Editorial Standards & Curation Methodology
+        </h2>
+        <div className="p-6 rounded-2xl anilist-card-static space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
+          <p>
+            Beyond raw seasonal databases, AnimeSenpai publishes original watch-order roadmaps, studio production primers, demographic explainers, and watchlist organization rubrics in our{' '}
+            <Link to="/guides" className="text-white underline font-semibold">
+              Editorial Guides Hub
+            </Link>
+            . Every guide is authored and reviewed directly by our editorial maintainer to ensure spoiler-safe accuracy and practical viewer utility.
+          </p>
+          <p className="text-slate-400">
+            Anime pages combine verified live API facts (airing schedules, episode runtimes, studio credits, voice cast, and official production trailers) with original time-commitment breakdowns so fans can decide what to watch next efficiently.
+          </p>
+        </div>
+      </section>
+
       {/* Legality & DMCA Compliance */}
       <section className="space-y-4">
         <h2 className="text-xl font-bold text-white flex items-center gap-2">

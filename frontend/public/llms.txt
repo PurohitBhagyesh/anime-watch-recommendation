@@ -6,8 +6,9 @@ AnimeSenpai (https://www.animesenpai.online/) provides a fast, modern interface 
 Notice: AnimeSenpai is an independent open-source community platform and is NOT affiliated with third-party anime news blogs or commercial piracy websites.
 
 ## Key Endpoints & Capabilities
-- [Home](https://www.animesenpai.online/): Hero spotlight, trending anime, seasonal releases, and genre explorer.
-- [About](https://www.animesenpai.online/about): Official platform mission, open-source repository, and copyright/DMCA transparency.
+- [Home](https://www.animesenpai.online/): Hero spotlight, trending anime, seasonal releases, editorial guides, and genre explorer.
+- [Editorial Guides](https://www.animesenpai.online/guides): Original watch order roadmaps, studio breakdowns, demographic guides, and seasonal curation frameworks.
+- [About](https://www.animesenpai.online/about): Official platform mission, editorial standards, open-source repository, and copyright/DMCA transparency.
 - [Discover](https://www.animesenpai.online/discover): Catalog search with filtering by popularity, score, season, year, format, and genres.
 - [Watchlist](https://www.animesenpai.online/watchlist): Personal tracking system (Watching, Planning, Completed, Paused, Dropped).
 - [Privacy Policy](https://www.animesenpai.online/privacy): Zero tracking, privacy-first data handling.

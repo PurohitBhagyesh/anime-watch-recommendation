@@ -14,6 +14,7 @@ import { HeroBanner } from '../components/home/HeroBanner';
 import { HomeNoticeBanner } from '../components/home/HomeNoticeBanner';
 import { CarouselRow } from '../components/home/CarouselRow';
 import { GenreGrid } from '../components/home/GenreGrid';
+import { EditorialHomeSection } from '../components/home/EditorialHomeSection';
 import { HeroSkeleton, CarouselRowSkeleton } from '../components/common/Skeleton';
 import initialHomeData from '../data/initialHomeData.json';
 import { useSEO, SITE_URL } from '../utils/seo';
@@ -200,6 +201,8 @@ export const HomePage: React.FC = () => {
             viewAllLink="/discover?status=NOT_YET_RELEASED"
           />
         </div>
+
+        <EditorialHomeSection />
       </div>
     </div>
   );

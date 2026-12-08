@@ -171,14 +171,23 @@ export const Footer: React.FC = () => {
                 </ul>
 
                 <h4 className="text-[11px] font-semibold uppercase tracking-widest text-[#9a9aa6] mb-2.5 font-mono">
-                  Formats
+                  Resources & Trust
                 </h4>
                 <div className="space-y-1.5 text-[13px]">
-                  <Link to="/discover?format=TV" className="block hover:text-white transition">
-                    TV Series
+                  <Link to="/guides" className="block hover:text-white transition">
+                    Editorial Guides
                   </Link>
-                  <Link to="/discover?format=MOVIE" className="block hover:text-white transition">
-                    Anime Movies
+                  <Link to="/about" className="block hover:text-white transition">
+                    About Us
+                  </Link>
+                  <Link to="/privacy" className="block hover:text-white transition">
+                    Privacy Policy
+                  </Link>
+                  <Link to="/terms" className="block hover:text-white transition">
+                    Terms of Service
+                  </Link>
+                  <Link to="/security" className="block hover:text-white transition">
+                    Security Center
                   </Link>
                 </div>
               </div>
@@ -205,9 +214,19 @@ export const Footer: React.FC = () => {
 
           {/* Bottom Bar (clears floating corner pills cleanly on both mobile & desktop) */}
           <div className="pt-5 border-t border-[#23232b] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#9a9aa6] text-center sm:text-left">
-            <p>
-              © {new Date().getFullYear()} AnimeSenpai (animesenpai.online) · License · Data via AniList GraphQL.
-            </p>
+            <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-2 gap-y-2">
+              <span className="py-1">© {new Date().getFullYear()} AnimeSenpai (animesenpai.online)</span>
+              <span aria-hidden="true">·</span>
+              <Link to="/about" className="inline-flex items-center min-h-[28px] px-1.5 py-1 hover:text-white transition">About</Link>
+              <span aria-hidden="true">·</span>
+              <Link to="/privacy" className="inline-flex items-center min-h-[28px] px-1.5 py-1 hover:text-white transition">Privacy Policy</Link>
+              <span aria-hidden="true">·</span>
+              <Link to="/terms" className="inline-flex items-center min-h-[28px] px-1.5 py-1 hover:text-white transition">Terms</Link>
+              <span aria-hidden="true">·</span>
+              <Link to="/license" className="inline-flex items-center min-h-[28px] px-1.5 py-1 hover:text-white transition">License</Link>
+              <span aria-hidden="true">·</span>
+              <a href="mailto:support@animesenpai.online" className="inline-flex items-center min-h-[28px] px-1.5 py-1 hover:text-white transition">Contact</a>
+            </div>
 
             <button
               type="button"

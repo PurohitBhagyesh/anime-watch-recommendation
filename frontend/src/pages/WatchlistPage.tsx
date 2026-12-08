@@ -1394,6 +1394,24 @@ export const WatchlistPage: React.FC = () => {
           )}
         </div>
       )}
+
+      {/* Watchlist Rating & Organization Editorial Reference */}
+      <section aria-label="Watchlist rating guide" className="p-5 sm:p-6 rounded-2xl bg-[#0c0c0f] border border-[#23232b] space-y-3">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h2 className="text-sm sm:text-base font-bold text-[#f5f5f7]">
+            Personal Watchlist Rubric & Portable Ownership
+          </h2>
+          <Link
+            to="/guides/how-to-build-track-anime-watchlist"
+            className="text-xs font-semibold text-[#818cf8] hover:text-white transition"
+          >
+            Read Full Watchlist Guide →
+          </Link>
+        </div>
+        <p className="text-xs text-[#9a9aa6] leading-relaxed">
+          Keep your active Watching list focused under 6 titles, calibrate your 1–10 ratings consistently ( reserving 9–10 for true favorites and 6–7 for solid seasonal watches), and use Export JSON above anytime to save a portable offline backup.
+        </p>
+      </section>
     </div>
   );
 };

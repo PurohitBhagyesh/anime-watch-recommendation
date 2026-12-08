@@ -52,7 +52,7 @@ export const HomeNoticeBanner: React.FC = () => {
             }
           }}
           aria-expanded={isOpen}
-          aria-label="Notice: Welcome to AnimeSenpai platform notice"
+          aria-label="Notice: Welcome to AnimeSenpai — Curated watch guides, live AniList schedules & editorial guides"
           className="w-full px-2.5 sm:px-4 py-2.5 sm:py-3 flex items-center justify-between gap-2.5 sm:gap-3 text-left cursor-pointer group select-none"
         >
           {/* Left Side: Dismiss Cross Button + Notice Badge + Headline */}
@@ -76,7 +76,7 @@ export const HomeNoticeBanner: React.FC = () => {
 
             {/* Headline Text */}
             <span className="text-xs sm:text-sm font-semibold text-[#f5f5f7] group-hover:text-white transition-colors truncate">
-              Welcome to AnimeSenpai — Ad-free tracking, live AniList schedules & portable backups
+              Welcome to AnimeSenpai — Curated watch guides, live AniList schedules & portable backups
             </span>
           </div>
 

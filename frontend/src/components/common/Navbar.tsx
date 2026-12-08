@@ -142,6 +142,7 @@ export const Navbar: React.FC = () => {
   const navLinks = [
     { label: 'Home', path: '/' },
     { label: 'Discover', path: '/discover' },
+    { label: 'Guides', path: '/guides' },
     { label: 'Watchlist', path: '/watchlist', badge: watchlist.length },
   ];
 

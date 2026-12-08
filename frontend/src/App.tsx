@@ -24,6 +24,8 @@ const TermsPage = React.lazy(() => import('./pages/TermsPage').then(m => ({ defa
 const LicensePage = React.lazy(() => import('./pages/LicensePage').then(m => ({ default: m.LicensePage })));
 const SecurityPage = React.lazy(() => import('./pages/SecurityPage').then(m => ({ default: m.SecurityPage })));
 const AboutPage = React.lazy(() => import('./pages/AboutPage').then(m => ({ default: m.AboutPage })));
+const GuidesPage = React.lazy(() => import('./pages/GuidesPage').then(m => ({ default: m.GuidesPage })));
+const GuideDetailPage = React.lazy(() => import('./pages/GuideDetailPage').then(m => ({ default: m.GuideDetailPage })));
 const NotFoundPage = React.lazy(() => import('./pages/NotFoundPage').then(m => ({ default: m.NotFoundPage })));
 
 // Seamlessly migrate legacy hash routes (e.g. /#/about -> /about) to clean URLs
@@ -84,6 +86,8 @@ export const App: React.FC = () => {
                         <Route path="/license" element={<LicensePage />} />
                         <Route path="/security" element={<SecurityPage />} />
                         <Route path="/about" element={<AboutPage />} />
+                        <Route path="/guides" element={<GuidesPage />} />
+                        <Route path="/guides/:slug" element={<GuideDetailPage />} />
                         <Route path="*" element={<NotFoundPage />} />
                       </Routes>
                     </Suspense>

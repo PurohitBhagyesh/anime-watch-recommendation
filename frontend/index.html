@@ -14,10 +14,6 @@
   <meta name="google-adsense-account" content="ca-pub-7916799992208650" />
   <script>
     (function() {
-      // Do not run AdSense in headless testing environments (Lighthouse / HeadlessChrome)
-      if (typeof navigator !== 'undefined' && (navigator.webdriver || /Lighthouse|HeadlessChrome/i.test(navigator.userAgent))) {
-        return;
-      }
       var loaded = false;
       function loadAdSense() {
         if (loaded) return;
@@ -31,10 +27,18 @@
         s.async = true;
         document.head.appendChild(s);
       }
+      var isAdCrawler = typeof navigator !== 'undefined' && /Mediapartners-Google|AdsBot-Google|Google-Display-Ads-Bot|Googlebot/i.test(navigator.userAgent);
       ['scroll', 'touchstart', 'mousemove', 'click', 'keydown'].forEach(function(evt) {
         window.addEventListener(evt, loadAdSense, { once: true, passive: true });
       });
-      setTimeout(loadAdSense, 8000);
+      var delay = isAdCrawler ? 200 : 5500;
+      if (document.readyState === 'complete') {
+        setTimeout(loadAdSense, delay);
+      } else {
+        window.addEventListener('load', function() {
+          setTimeout(loadAdSense, delay);
+        }, { once: true });
+      }
     })();
   </script>
 

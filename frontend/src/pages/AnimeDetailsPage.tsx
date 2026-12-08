@@ -884,6 +884,73 @@ export const AnimeDetailsPage: React.FC = () => {
             {/* Tab Panels */}
             {activeTab === 'overview' && (
               <div className="space-y-6 animate-fadeIn">
+                {/* Original Publisher Editorial Viewing Guide & Runtime Analysis */}
+                <section aria-label="Editorial viewing guide" className="p-5 rounded-2xl anilist-card-static space-y-3.5">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h2 className="text-xs sm:text-sm font-bold text-white flex items-center gap-2">
+                      <Sparkles aria-hidden="true" className="w-4 h-4 text-[#818cf8]" />
+                      <span>Viewing Guide & Commitment Breakdown</span>
+                    </h2>
+                    <Link
+                      to="/guides/complete-anime-watch-order-guide"
+                      className="text-[11px] font-semibold text-[#818cf8] hover:text-white transition"
+                    >
+                      Read Watch Order Guides →
+                    </Link>
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                    <div className="p-3.5 rounded-xl bg-[#0b0b0d] border border-[#232329] space-y-1">
+                      <span className="text-[10px] font-mono uppercase tracking-wider text-[#9a9aa6]">
+                        Time Commitment
+                      </span>
+                      <p className="font-semibold text-white">
+                        {anime.episodes && anime.duration
+                          ? `~${Math.max(1, Math.round((anime.episodes * anime.duration) / 60))} hours (${anime.episodes} ep)`
+                          : anime.episodes
+                          ? `${anime.episodes} episodes (${anime.format || 'TV'})`
+                          : anime.format === 'MOVIE'
+                          ? `Feature Film (${anime.duration ? `${anime.duration} min` : 'Theatrical'})`
+                          : 'Ongoing / Multi-Cour Release'}
+                      </p>
+                      <p className="text-[11px] text-[#9a9aa6] leading-relaxed">
+                        {anime.episodes && anime.episodes <= 13
+                          ? 'Ideal weekend single-cour binge format.'
+                          : anime.episodes && anime.episodes <= 26
+                          ? 'Standard two-cour seasonal commitment.'
+                          : 'Long-form multi-arc narrative best tracked episode by episode.'}
+                      </p>
+                    </div>
+                    <div className="p-3.5 rounded-xl bg-[#0b0b0d] border border-[#232329] space-y-1">
+                      <span className="text-[10px] font-mono uppercase tracking-wider text-[#9a9aa6]">
+                        Studio & Craft Context
+                      </span>
+                      <p className="font-semibold text-white truncate">
+                        {studioName ? `Animated by ${studioName}` : `${anime.source ? anime.source.toLowerCase().replace(/_/g, ' ') : 'Original'} Adaptation`}
+                      </p>
+                      <p className="text-[11px] text-[#9a9aa6] leading-relaxed">
+                        Blends {(anime.genres || ['Anime']).slice(0, 2).join(' & ')} themes{anime.seasonYear ? ` from the ${anime.seasonYear} release slate` : ''}.
+                      </p>
+                    </div>
+                    <div className="p-3.5 rounded-xl bg-[#0b0b0d] border border-[#232329] space-y-1">
+                      <span className="text-[10px] font-mono uppercase tracking-wider text-[#9a9aa6]">
+                        Community Reception
+                      </span>
+                      <p className="font-semibold text-white">
+                        {anime.averageScore
+                          ? `${anime.averageScore}% Community Approval`
+                          : 'Anticipated / Unscored Release'}
+                      </p>
+                      <p className="text-[11px] text-[#9a9aa6] leading-relaxed">
+                        {anime.averageScore && anime.averageScore >= 82
+                          ? 'Top-tier critical consensus across AniList viewers.'
+                          : anime.averageScore && anime.averageScore >= 72
+                          ? 'Strong genre reputation and consistent audience retention.'
+                          : 'Check Relations & Official Trailer above before adding to Planning.'}
+                      </p>
+                    </div>
+                  </div>
+                </section>
+
                 {/* Official Links & Resources */}
                 <OfficialResources links={anime.externalLinks || []} />
 
