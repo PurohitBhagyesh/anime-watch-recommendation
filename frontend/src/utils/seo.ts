@@ -2,6 +2,8 @@ import { useEffect } from 'react';
 
 export const SITE_URL = 'https://www.animesenpai.online';
 export const SITE_NAME = 'AnimeSenpai';
+export const SITE_OWNER_NAME = 'Purohit Shivam';
+export const SITE_OWNER_URL = 'https://www.instagram.com/purohitshivam23/';
 export const DEFAULT_OG_IMAGE = 'https://www.animesenpai.online/og-banner.jpg?v=8';
 export const DEFAULT_ROBOTS = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
 
@@ -88,6 +90,12 @@ export function useSEO({
 
     setMeta('og:type', ogType, true);
     setMeta('og:site_name', SITE_NAME, true);
+    setMeta('author', SITE_OWNER_NAME);
+    setMeta('copyright', SITE_OWNER_NAME);
+    setLink('author', SITE_OWNER_URL);
+    if (ogType === 'article') {
+      setMeta('article:author', SITE_OWNER_URL, true);
+    }
     setMeta('twitter:card', twitterCard);
     setMeta('robots', robots);
     setMeta('googlebot', robots);

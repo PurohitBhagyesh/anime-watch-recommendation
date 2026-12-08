@@ -39,8 +39,15 @@ export const AboutPage: React.FC = () => {
       },
       founder: {
         '@type': 'Person',
-        name: 'Bhagyesh Purohit',
+        '@id': 'https://www.instagram.com/purohitshivam23/#person',
+        name: 'Purohit Shivam',
+        url: 'https://www.instagram.com/purohitshivam23/',
+        sameAs: ['https://www.instagram.com/purohitshivam23/'],
       },
+      sameAs: [
+        'https://www.instagram.com/purohitshivam23/',
+        'https://github.com/PurohitBhagyesh/anime-watch-recommendation',
+      ],
       contactPoint: [
         {
           '@type': 'ContactPoint',

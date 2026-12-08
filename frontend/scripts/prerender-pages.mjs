@@ -139,6 +139,12 @@ function buildStaticPage({
       /<meta property="og:type" content=".*?" \/>/,
       `<meta property="og:type" content="${escapeHtml(ogType)}" />`
     );
+    if (ogType === 'article') {
+      html = html.replace(
+        '</head>',
+        `  <meta property="article:author" content="https://www.instagram.com/purohitshivam23/" />\n</head>`
+      );
+    }
   }
 
   html = html.replace(
@@ -426,7 +432,35 @@ if (guides.length > 0) {
         '@type': 'Article',
         headline: g.title,
         description: g.excerpt,
-        author: { '@type': 'Person', name: g.author },
+        author: [
+          {
+            '@type': 'Person',
+            '@id': 'https://www.instagram.com/purohitshivam23/#person',
+            name: 'Purohit Shivam',
+            url: 'https://www.instagram.com/purohitshivam23/',
+            sameAs: ['https://www.instagram.com/purohitshivam23/'],
+          },
+          { '@type': 'Person', name: g.author },
+        ],
+        copyrightHolder: {
+          '@type': 'Person',
+          '@id': 'https://www.instagram.com/purohitshivam23/#person',
+          name: 'Purohit Shivam',
+          url: 'https://www.instagram.com/purohitshivam23/',
+          sameAs: ['https://www.instagram.com/purohitshivam23/'],
+        },
+        publisher: {
+          '@type': 'Organization',
+          '@id': `${SITE_URL}/#organization`,
+          name: 'AnimeSenpai',
+          founder: {
+            '@type': 'Person',
+            '@id': 'https://www.instagram.com/purohitshivam23/#person',
+            name: 'Purohit Shivam',
+            url: 'https://www.instagram.com/purohitshivam23/',
+            sameAs: ['https://www.instagram.com/purohitshivam23/'],
+          },
+        },
         datePublished: g.publishedAt,
         dateModified: g.updatedAt,
         mainEntityOfPage: `${SITE_URL}/guides/${g.slug}`,

@@ -28,14 +28,37 @@ export const GuideDetailPage: React.FC = () => {
           '@type': 'Article',
           headline: guide.title,
           description: guide.excerpt,
-          author: {
+          author: [
+            {
+              '@type': 'Person',
+              '@id': 'https://www.instagram.com/purohitshivam23/#person',
+              name: 'Purohit Shivam',
+              url: 'https://www.instagram.com/purohitshivam23/',
+              sameAs: ['https://www.instagram.com/purohitshivam23/'],
+            },
+            {
+              '@type': 'Person',
+              name: guide.author,
+            },
+          ],
+          copyrightHolder: {
             '@type': 'Person',
-            name: guide.author,
+            '@id': 'https://www.instagram.com/purohitshivam23/#person',
+            name: 'Purohit Shivam',
+            url: 'https://www.instagram.com/purohitshivam23/',
+            sameAs: ['https://www.instagram.com/purohitshivam23/'],
           },
           publisher: {
             '@type': 'Organization',
             '@id': `${SITE_URL}/#organization`,
             name: 'AnimeSenpai',
+            founder: {
+              '@type': 'Person',
+              '@id': 'https://www.instagram.com/purohitshivam23/#person',
+              name: 'Purohit Shivam',
+              url: 'https://www.instagram.com/purohitshivam23/',
+              sameAs: ['https://www.instagram.com/purohitshivam23/'],
+            },
           },
           datePublished: guide.publishedAt,
           dateModified: guide.updatedAt,
