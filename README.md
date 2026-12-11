@@ -38,6 +38,19 @@
 
 ---
 
+## Contents
+
+- [📚 Documentation & Governance](#-documentation--governance)
+- [🌐 Live Production Deployments](#-live-production-deployments)
+- [✨ Features at a Glance](#-features-at-a-glance)
+- [📱 Cross-Device Responsive Architecture](#-cross-device-responsive-architecture)
+- [🚀 SEO, Social Preview & Google Search / Video Indexing Engine](#-seo-social-preview--google-search--video-indexing-engine)
+- [🔒 Defense-in-Depth Security Architecture](#-defense-in-depth-security-architecture)
+- [⚡ Local Development Quick Start](#-local-development-quick-start)
+- [📡 API Endpoints Reference](#-api-endpoints-reference)
+- [⚡ Mobile & Desktop Performance & PageSpeed Optimization](#-mobile--desktop-performance--pagespeed-optimization)
+- [📬 Contact & License](#-contact--license)
+
 ## 📚 Documentation & Governance
 
 * 🏛️ **[Technical Requirements Document (TRD.md)](TRD.md)** — Comprehensive engineering specification, SLAs, Core Web Vitals, API contracts, and security architecture.
